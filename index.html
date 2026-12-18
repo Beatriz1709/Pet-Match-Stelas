@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet-Match — Encontre seu novo amigo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-content">
+      <div class="brand">
+        <span class="brand-badge">🐾</span>
+        <div>
+          <h1>Pet-Match</h1>
+          <p>Conexões para adoção responsável</p>
+        </div>
+      </div>
+
+      <nav class="filters" aria-label="Filtrar pets">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="cachorro">Cachorros</button>
+        <button class="filter-btn" data-filter="gato">Gatos</button>
+      </nav>
+
+      <div class="likes-counter" aria-live="polite">
+        Curtidos: <strong id="likesCount">0</strong>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero">
+      <h2>Conheça pets perto de você</h2>
+      <p>Explore perfis, filtre por espécie e marque os animais que combinam com o seu estilo de vida.</p>
+    </section>
+
+    <section id="petGrid" class="pet-grid" aria-label="Lista de pets"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
